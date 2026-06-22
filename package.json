@@ -1,7 +1,7 @@
 {
   "name": "olga-ugc",
   "private": true,
-  "version": "1.2.1",
+  "version": "1.2.2",
   "type": "module",
   "description": "Olga UGC course landing — Vite + React, deployable to Cloudflare Pages.",
   "scripts": {
